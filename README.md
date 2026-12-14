@@ -51,7 +51,7 @@ First launch:
 
 Later launches use the saved connection. See [installation and SSH setup](docs/install.md) for manual downloads, custom paths, updates and uninstall.
 
-> **Not published yet:** these commands become available once the GitHub repository is public and its first downloadable release has been published.
+The installers above use the latest published stable release. See the [GitHub releases page](https://github.com/Shumair99/host-ops/releases) for available versions and downloads.
 
 ---
 
